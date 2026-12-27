@@ -1,0 +1,5 @@
+print("Hello There Are You Ready to Genrate a Band Name for your Band Group!!")
+city = input("Enter City Name: ")
+pet = input("Enter Pet Name: ")
+print("The Name of Your Band May be: ")
+print(city + " " + pet)
